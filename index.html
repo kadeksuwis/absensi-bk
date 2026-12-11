@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Absensi Siswa & Monitoring BK</title>
+  <!-- Tailwind via CDN + font -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="min-h-screen">
+<header class="bar">
+  <h1 class="font-extrabold text-lg">Absensi & Monitoring BK</h1>
+  <button id="btnSet" class="btn-ghost">Pengaturan</button>
+</header>
+
+<main class="max-w-3xl mx-auto p-3 sm:p-5 space-y-5">
+  <!-- Panel peringatan Alpha (diisi app.js) -->
+  <section id="peringatan"></section>
+
+  <!-- Pilih kelas & tanggal -->
+  <section class="card grid grid-cols-2 gap-3">
+    <label class="text-sm font-semibold">Kelas
+      <select id="kelas" class="inp mt-1 w-full"></select></label>
+    <label class="text-sm font-semibold">Tanggal
+      <input id="tanggal" type="date" class="inp mt-1 w-full"></label>
+  </section>
+
+  <!-- Daftar siswa (default Hadir) -->
+  <section class="card">
+    <div class="flex items-center justify-between mb-2">
+      <p id="ringkas" class="text-sm text-slate-600"></p>
+      <button id="btnSemuaH" class="btn-ghost">Tandai semua hadir</button>
+    </div>
+    <div id="daftar" class="divide-y"></div>
+    <button id="btnSimpan" class="btn-main w-full mt-4">Simpan absensi kelas</button>
+  </section>
+
+  <!-- Riwayat -->
+  <section class="card">
+    <h2 class="font-bold mb-2">Riwayat absensi (kelas & tanggal terpilih)</h2>
+    <div class="overflow-x-auto"><table class="w-full text-sm" id="riwayat"></table></div>
+  </section>
+</main>
+
+<!-- Modal pengaturan batas alpha -->
+<dialog id="dlgSet" class="card">
+  <h2 class="font-bold mb-2">Batas Alpha</h2>
+  <p class="text-sm text-slate-600 mb-3">Siswa dengan total Alpha sama atau lebih dari angka ini muncul di panel peringatan.</p>
+  <input id="inBatas" type="number" min="1" class="inp w-full mb-3">
+  <div class="flex gap-2 justify-end">
+    <button id="btnBatal" class="btn-ghost">Batal</button>
+    <button id="btnSimpanSet" class="btn-main">Simpan pengaturan</button>
+  </div>
+</dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

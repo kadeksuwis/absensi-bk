@@ -1,0 +1,21 @@
+/* Palet: tinta biru-hijau, kertas hangat, merah untuk peringatan */
+:root{--ink:#12303a;--teal:#0f766e;--paper:#f3f5f2;--red:#b42318}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+.bar{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:.75rem 1rem;background:var(--ink);color:#fff}
+.card{background:#fff;border-radius:10px;padding:1rem;box-shadow:0 1px 2px rgba(18,48,58,.12)}
+.inp{border:1px solid #c5d0cc;border-radius:8px;padding:.5rem .6rem;background:#fff}
+.btn-main{background:var(--teal);color:#fff;font-weight:700;padding:.7rem 1rem;border-radius:8px}
+.btn-main:disabled{opacity:.5}
+.btn-ghost{border:1px solid currentColor;padding:.35rem .7rem;border-radius:8px;font-size:.85rem;font-weight:600}
+.row{padding:.6rem 0}
+.rowtop{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.st{width:2.5rem;height:2.5rem;border-radius:8px;border:1px solid #c5d0cc;font-weight:800;background:#fff}
+.st.on.st-H{background:#0f766e;color:#fff}.st.on.st-S{background:#b7791f;color:#fff}
+.st.on.st-I{background:#2b6cb0;color:#fff}.st.on.st-A{background:var(--red);color:#fff}
+.extra{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.5rem}
+.extra .inp{flex:1;min-width:8rem}
+.thumb{width:44px;height:44px;object-fit:cover;border-radius:6px}
+.alert{background:#fff1f0;border:2px solid var(--red);border-radius:10px;padding:1rem}
+#toast{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:8px;display:none}
+th,td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #e3e8e5}
+dialog{max-width:22rem;width:92%}
