@@ -19,3 +19,12 @@ body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--paper
 #toast{position:fixed;bottom:1rem;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:.6rem 1rem;border-radius:8px;display:none}
 th,td{text-align:left;padding:.4rem .5rem;border-bottom:1px solid #e3e8e5}
 dialog{max-width:22rem;width:92%}
+
+/* [UPDATE: gaya tab, hasil pencarian, sorotan baris, tabel data] */
+.tab{padding:.35rem .7rem;border-radius:8px;font-size:.85rem;font-weight:600;color:#cfe3de}
+.tab.on{background:#fff;color:var(--ink)}
+.hasil{position:absolute;left:0;right:0;top:100%;z-index:20;background:#fff;border-radius:8px;box-shadow:0 6px 18px rgba(18,48,58,.2);overflow:hidden}
+.hit{display:block;width:100%;text-align:left;padding:.55rem .75rem;border-bottom:1px solid #eef1ef}
+.hit:hover{background:#e6f2ef}.hit small{color:#64748b;margin-left:.4rem}
+.row.hl{background:#fff4c2;transition:background .3s}
+[hidden]{display:none!important}
