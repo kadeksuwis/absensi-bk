@@ -1,6 +1,7 @@
 // ===== FRONTEND ABSENSI & MONITORING BK =====
 // Tempel URL Web App hasil deploy Apps Script (berakhiran /exec)
-const API_URL = 'GANTI_URL_WEB_APP';
+// [UPDATE: API_URL sudah diisi dengan URL Web App Apps Script]
+const API_URL = 'https://script.google.com/macros/s/AKfycbw7DPUSKMIiVxFZ0FD4sGAUui37qjLlaKqvwK2O2zDghyVR6nlv4UigdukLDo41ezKkhw/exec';
 
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
